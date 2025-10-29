@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syafikunnajah</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .dark-mode {
+            background-color: #333;
+            color: #f4f4f4;
+        }
+        header {
+            text-align: center;
+            padding: 50px;
+            background-color: #4CAF50;
+            color: white;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .dark-mode .container {
+            background: #444;
+        }
+        img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto 20px;
+        }
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Website Saya</h1>
+        <p>Perkenalan diri singkat</p>
+    </header>
+    
+    <div class="container">
+        <img src="sypk.jpeg" alt="Imam Ahmad Syafi'Unnajah">
+        <h2>Halo, Perkenalkan nama saya Imam Ahmad Syafi'unnajah </h2>
+        <p><strong>Bio:</strong> Saya adalah siswa MA MIDANUTTA'LIM, dan saya lahir di jombang pada Tanggal 24 Oktober 2008. Saya suka iseng iseng design, dan saat ini sedang belajar design dan coding untuk mengisi waktu luang hehehe.</p>
+        <h3>Hobi Saya</h3>
+        <ul>
+            <li>Buat design</li>
+            <li>Bermain laptop</li>
+            <li>Coding jika memang gabut banget heheheh</li>
+        </ul>
+        <h3>Kontak</h3>
+        <p>Email: syafikunnajah@gmail.com</p>
+        <p>Instagram: @anu_syapikshu</p>
+        
+        <button onclick="toggleDarkMode()">Ubah Tema</button>
+    </div>
+
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+        }
+    </script>
+</body>
+</html>
